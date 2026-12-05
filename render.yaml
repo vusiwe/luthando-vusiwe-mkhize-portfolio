@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: vusiwe
+    runtime: static
+    branch: main
+    buildCommand: echo "Static site; no build required"
+    staticPublishPath: .
