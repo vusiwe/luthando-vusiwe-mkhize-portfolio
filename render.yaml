@@ -1,7 +1,7 @@
 services:
   - type: web
     name: vusiwe
-    runtime: static
+    runtime: node
     branch: main
-    buildCommand: echo "Static site; no build required"
-    staticPublishPath: .
+    buildCommand: echo "No build step needed"
+    startCommand: node server.js
